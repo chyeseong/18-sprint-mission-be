@@ -2,34 +2,9 @@
 
 Express와 MongoDB(Mongoose)로 만든 중고마켓 상품 API입니다.
 
-## 스프린트 미션 요구사항
+## 배포 주소
 
-### 기본 요구사항
-
-#### 공통
-
-- [x] Github에 스프린트 미션 PR 만들기
-- [x] Express를 사용해 진행
-
-#### 백엔드 - 중고마켓
-
-- [x] Product 스키마 작성
-  - [x] `id`, `name`, `description`, `price`, `tags`, `createdAt`, `updatedAt` 필드
-- [x] 상품 등록 API (`name`, `description`, `price`, `tags` 입력)
-- [x] 상품 상세 조회 API (`id`, `name`, `description`, `price`, `tags`, `createdAt` 조회)
-- [x] 상품 수정 API (PATCH 메서드)
-- [x] 상품 삭제 API
-- [x] 상품 목록 조회 API
-  - [x] `id`, `name`, `price`, `createdAt` 조회
-  - [x] offset 방식 페이지네이션
-  - [x] 최신순(`recent`) 정렬
-  - [x] `name`, `description` 단어 검색
-- [x] 각 API에 적절한 에러 처리
-- [x] 각 API 응답에 적절한 상태 코드
-- [x] `.env` 파일에 환경 변수 설정
-- [x] CORS 설정
-- [x] render.com 배포 ([배포 주소](https://one8-sprint-mission-be-1.onrender.com/products))
-- [x] MongoDB 활용
+[배포 주소](https://one8-sprint-mission-be-1.onrender.com/products)
 
 ## 사용 기술
 
