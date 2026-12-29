@@ -90,17 +90,19 @@ app.get("/products", async (req, res) => {
       /[.*+?^${}()|[\]\\]/g,
       "\\$&",
     );
-    const products = await Product.find({
+    const filter = {
       $or: [
         { name: { $regex: keyword } },
         { description: { $regex: keyword } },
       ],
-    })
+    };
+    const products = await Product.find(filter)
       .select("name price createdAt")
       .sort({ createdAt: -1 })
       .skip(offset)
       .limit(limit);
-    res.status(200).json(products);
+    const totalCount = await Product.countDocuments(filter);
+    res.status(200).json({ list: products, totalCount: totalCount });
   } catch (error) {
     console.log(error.name);
     res.status(500).json({ message: "서버 에러가 발생했습니다." });
