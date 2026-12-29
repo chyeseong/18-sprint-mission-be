@@ -1,0 +1,26 @@
+### 상품 등록
+POST  http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "키보드",
+  "description": "타건감이 좋은 키보드에요.",
+  "price": 3000000000,
+  "tags": []
+}
+### 상품 상세조회
+GET http://localhost:3000/products/6b33548757664b7524e50713
+
+### 상품 삭제
+DELETE  http://localhost:3000/products/6b33548757664b7524e50713
+
+### 상품 수정
+PATCH  http://localhost:3000/products/6b335fe33f0e9f39e7605222
+Content-Type: application/json
+
+{
+  "price": "50000"
+}
+
+### 전체상품 조회
+GET http://localhost:3000/products
