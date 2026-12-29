@@ -107,6 +107,6 @@ app.get("/products", async (req, res) => {
   }
 });
 
-app.listen(3000, () => {
+app.listen(process.env.PORT || 3000, () => {
   console.log("서버 접속 성공적으로 완료 했습니다.🫡🫡🫡");
 });
